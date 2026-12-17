@@ -1032,7 +1032,7 @@ html[dir=ltr] :where(.al):hover .c{transform:translateX(3px)}
 .faculty-carousel-controls button:disabled{opacity:.38;cursor:default}
 .faculty-carousel-controls svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .faculty-carousel-viewport{width:100%;overflow:hidden}
-.faculty-carousel-track{--faculty-gap:20px;display:grid;grid-auto-flow:column;grid-template-columns:repeat(11,minmax(0,calc((100% - 60px)/4)));gap:var(--faculty-gap);width:100%;transition:transform .55s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.faculty-carousel-track{--faculty-gap:20px;display:grid;grid-auto-flow:column;grid-template-columns:repeat(11,calc((100% - 40px)/3));gap:var(--faculty-gap);width:100%;transition:transform .55s cubic-bezier(.22,.61,.36,1);will-change:transform}
 .faculty-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(65,48,40,.08);border-radius:14px;color:var(--ink,var(--c-ink-100-3));text-decoration:none;box-shadow:0 8px 22px rgba(29,24,21,.08);transition:transform .3s,box-shadow .3s}
 .faculty-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(29,24,21,.15)}
 .faculty-card-image{aspect-ratio:4/5;overflow:hidden;background:#e9e5e0}
@@ -1044,7 +1044,7 @@ html[dir=ltr] :where(.al):hover .c{transform:translateX(3px)}
 .faculty-card-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
 .faculty-card:hover .faculty-card-link svg{transform:translateX(-3px)}
 html[lang="en"] .faculty-card:hover .faculty-card-link svg{transform:translateX(3px)}
-@media(max-width:980px){.faculty-carousel-track{grid-template-columns:repeat(11,minmax(0,calc((100% - 40px)/3)))}}
-@media(max-width:680px){.faculty-carousel{padding:52px 0 58px}.faculty-carousel-track{grid-template-columns:repeat(11,minmax(0,calc((100% - 20px)/2)))}.faculty-carousel-controls button{width:40px;height:40px}}
-@media(max-width:460px){.faculty-carousel-track{grid-template-columns:repeat(11,minmax(0,84%))}.faculty-card-image{aspect-ratio:5/6}}
+@media(max-width:980px){.faculty-carousel-track{grid-template-columns:repeat(11,calc((100% - 40px)/3))}}
+@media(max-width:680px){.faculty-carousel{padding:52px 0 58px}.faculty-carousel-track{grid-template-columns:repeat(11,calc((100% - 20px)/2))}.faculty-carousel-controls button{width:40px;height:40px}}
+@media(max-width:460px){.faculty-carousel-track{grid-template-columns:repeat(11,84%)}.faculty-card-image{aspect-ratio:5/6}}
 @media(prefers-reduced-motion:reduce){.faculty-carousel-track,.faculty-card,.faculty-card-image img,.faculty-carousel-controls button{transition:none!important}}
